@@ -2,6 +2,15 @@
 // Loaded in <head>, so the page never flashes first. Without scripts there is no opening and the page is simply there.
 (function () {
   'use strict';
+  // Language: a Spanish or Portuguese browser lands on its own page, unless the visitor chose a language before.
+  var choice = null;
+  try { choice = localStorage.getItem('gm-lang'); } catch (e) { /* storage blocked */ }
+  if (/[?&]lang=en\b/.test(location.search)) {
+    try { localStorage.setItem('gm-lang', 'en'); } catch (e) { /* storage blocked */ }
+  } else if (location.pathname === '/' || location.pathname === '/index.html') {
+    var speak = choice || (navigator.language || '').slice(0, 2).toLowerCase();
+    if (speak === 'es' || speak === 'pt') { location.replace('/' + speak + '/' + location.search + location.hash); return; }
+  }
   var root = document.documentElement, KEY = 'gm-intro';
   var seen = false;
   try { seen = sessionStorage.getItem(KEY) === '1'; } catch (e) { /* storage blocked: show it */ }

@@ -3,16 +3,24 @@
   var $ = function (s) { return document.querySelector(s); };
   document.documentElement.classList.add('js');
 
+  /* The few words the scripts write themselves, in the page's language. */
+  var WORDS = {
+    en: { play: 'Play the film', pause: 'Pause the film', day: 'Day', sunset: 'Sunset', night: 'Night', send: 'Sign up for testing', sending: 'Sending', preview: 'This is a preview, so nothing was sent. On the real site the thank-you message shows here.' },
+    es: { play: 'Reproducir la pel\u00edcula', pause: 'Pausar la pel\u00edcula', day: 'D\u00eda', sunset: 'Atardecer', night: 'Noche', send: 'Inscr\u00edbete para las pruebas', sending: 'Enviando', preview: 'Esto es una vista previa, as\u00ed que no se envi\u00f3 nada. En el sitio real aqu\u00ed aparece el mensaje de agradecimiento.' },
+    pt: { play: 'Reproduzir o filme', pause: 'Pausar o filme', day: 'Dia', sunset: 'P\u00f4r do sol', night: 'Noite', send: 'Inscreva-se para os testes', sending: 'Enviando', preview: 'Isto \u00e9 uma pr\u00e9via, ent\u00e3o nada foi enviado. No site real a mensagem de agradecimento aparece aqui.' }
+  };
+  var W = WORDS[(document.documentElement.lang || 'en').slice(0, 2)] || WORDS.en;
+
   /* Hero film: the picture first, the film after the page has loaded, only while it is on the screen. */
   var film = $('#fight'), toggle = $('#film-toggle'), stopped = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (navigator.connection && navigator.connection.saveData) { stopped = true; }
   var near = true;
   function sync() {
     if (!stopped && near && !document.hidden) {
-      if (!film.src) { film.src = matchMedia('(max-width: 820px)').matches ? 'assets/fight-phone.mp4' : 'assets/fight-wide.mp4'; }
+      if (!film.src) { film.src = matchMedia('(max-width: 820px)').matches ? '/assets/fight-phone.mp4' : '/assets/fight-wide.mp4'; }
       film.play().catch(function () {});
     } else { film.pause(); }
-    toggle.setAttribute('aria-label', stopped ? 'Play the film' : 'Pause the film');
+    toggle.setAttribute('aria-label', stopped ? W.play : W.pause);
     toggle.classList.toggle('stopped', stopped);
   }
   toggle.hidden = false;
@@ -32,7 +40,7 @@
   $('#watch').addEventListener('click', function (e) {
     e.preventDefault();
     var v = document.createElement('video');
-    v.src = this.getAttribute('href'); v.controls = true; v.playsInline = true; v.poster = 'assets/poster-wide.webp';
+    v.src = this.getAttribute('href'); v.controls = true; v.playsInline = true; v.poster = '/assets/poster-wide.webp';
     present(v); near = false; sync(); v.play().catch(function () {});
   });
   document.querySelectorAll('a.zoom').forEach(function (a) {
@@ -47,7 +55,7 @@
   function turn() {
     var v = hour.value / 50;
     sunset.style.opacity = Math.min(1, v); night.style.opacity = Math.max(0, v - 1);
-    hour.setAttribute('aria-valuetext', v < 0.5 ? 'Day' : v < 1.5 ? 'Sunset' : 'Night');
+    hour.setAttribute('aria-valuetext', v < 0.5 ? W.day : v < 1.5 ? W.sunset : W.night);
   }
   hour.addEventListener('input', turn); turn();
 
@@ -79,13 +87,19 @@
   var known = { tiktok: 'TikTok', instagram: 'Instagram', youtube: 'YouTube', facebook: 'Facebook', x: 'X', twitter: 'X', discord: 'Discord', reddit: 'Reddit', friend: 'A friend' };
   var from = (new URLSearchParams(location.search).get('from') || '').toLowerCase();
   if (known[from]) { heard.value = known[from]; }
+
+  /* Language switch: remembers the choice and keeps the "from" of a social link. */
+  document.querySelectorAll('.lang a').forEach(function (a) {
+    if (known[from]) { a.href = a.getAttribute('href') + (a.getAttribute('href').indexOf('?') < 0 ? '?' : '&') + 'from=' + from; }
+    a.addEventListener('click', function (e) { e.stopPropagation(); try { localStorage.setItem('gm-lang', a.lang); } catch (e) { /* storage blocked */ } });
+  });
   function thanks() { clearTimeout(timer); form.hidden = true; var t = $('#signup-thanks'); t.hidden = false; t.focus(); }
   sink.addEventListener('load', function () { if (sent) { thanks(); } });
   form.addEventListener('submit', function (e) {
     if ($('#signup-site').value) { e.preventDefault(); return; }
     // Remove data-preview from the form to go live.
-    if (form.hasAttribute('data-preview')) { e.preventDefault(); $('#signup-thanks p').textContent = 'This is a preview, so nothing was sent. On the real site the thank-you message shows here.'; thanks(); return; }
-    sent = true; send.disabled = true; send.textContent = 'Sending'; late.hidden = true;
-    timer = setTimeout(function () { sent = false; send.disabled = false; send.textContent = 'Sign up for testing'; late.hidden = false; late.focus(); }, 15000);
+    if (form.hasAttribute('data-preview')) { e.preventDefault(); $('#signup-thanks p').textContent = W.preview; thanks(); return; }
+    sent = true; send.disabled = true; send.textContent = W.sending; late.hidden = true;
+    timer = setTimeout(function () { sent = false; send.disabled = false; send.textContent = W.send; late.hidden = false; late.focus(); }, 15000);
   });
 }());

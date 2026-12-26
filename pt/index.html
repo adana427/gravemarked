@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gravemarked Online | Um MMORPG medieval sombrio</title>
+<meta name="description" content="Gravemarked Online: um MMORPG medieval sombrio onde o combate vem primeiro e nada que dê poder é vendido, nunca.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self'; frame-src https://docs.google.com; base-uri 'none'; form-action https://docs.google.com">
+<link rel="canonical" href="https://gravemarked.com/pt/">
+<link rel="alternate" hreflang="en" href="https://gravemarked.com/">
+<link rel="alternate" hreflang="es" href="https://gravemarked.com/es/">
+<link rel="alternate" hreflang="pt" href="https://gravemarked.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://gravemarked.com/">
+<meta property="og:url" content="https://gravemarked.com/pt/">
+<meta property="og:locale" content="pt_BR">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#05070d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gravemarked Online: todo túmulo tem um nome. Conquiste o seu.">
+<meta property="og:description" content="Um MMORPG medieval sombrio onde o combate vem primeiro. Inscreva-se para os testes.">
+<meta property="og:image" content="https://gravemarked.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.webp" type="image/webp">
+<link rel="preload" as="image" href="/assets/poster-phone.webp" media="(max-width: 820px)">
+<link rel="preload" as="image" href="/assets/poster-wide.webp" media="(min-width: 821px)">
+<link rel="stylesheet" href="/styles.css">
+<script src="/intro.js"></script>
+</head>
+<body>
+
+<div id="gate" role="dialog" aria-modal="true" aria-label="Gravemarked Online">
+  <div class="half up"><img src="/assets/crest.webp" alt="" width="720" height="508"></div>
+  <div class="half down"><img src="/assets/crest.webp" alt="" width="720" height="508"></div>
+  <svg class="crack" aria-hidden="true"><path class="haze"/><path class="glow"/><path class="core"/></svg>
+  <canvas aria-hidden="true"></canvas>
+  <div class="gate-words">
+    <img src="/assets/word.webp" alt="Gravemarked Online" width="720" height="143">
+    <p>Todo túmulo tem um nome.</p>
+    <button id="gate-enter" class="btn gold" type="button"><span>Conquiste o seu</span></button>
+  </div>
+  <i class="flash" aria-hidden="true"></i>
+</div>
+
+<svg class="scar" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 0 7 6 3 11 6 17 4 24 8 30 5 37 7 43 2 50 6 56 4 63 7 69 3 76 6 82 4 89 7 95 5 100"/></svg>
+<a class="skip" href="#home">Pular para a página</a>
+<header class="top">
+  <a class="brand" href="#home"><img src="/assets/icon.webp" alt="" width="40" height="40"><span>Gravemarked</span></a>
+  <nav class="wide-nav" aria-label="Principal">
+    <a href="#game">Combate</a><a href="#classes">Classes</a><a href="#world">Mundo</a><a href="#factions">Facções</a><a href="#news">Notícias</a><a href="#roadmap">Roteiro</a><a href="#about">Sobre nós</a>
+  </nav>
+  <nav class="lang lang-top" aria-label="Idioma"><a href="/?lang=en" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a><a href="/pt/" lang="pt" hreflang="pt" aria-current="page">PT</a></nav>
+  <a class="btn gold small-btn" href="#signup">Inscreva-se</a>
+  <details id="menu">
+    <summary aria-label="Menu"><span></span></summary>
+    <nav aria-label="Celular">
+      <a href="#game">Combate</a><a href="#classes">Classes</a><a href="#world">Mundo</a><a href="#factions">Facções</a><a href="#news">Notícias</a><a href="#promise">Nossa promessa</a><a href="#roadmap">Roteiro</a><a href="#about">Sobre nós</a><nav class="lang lang-menu" aria-label="Idioma"><a href="/?lang=en" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a><a href="/pt/" lang="pt" hreflang="pt" aria-current="page">PT</a></nav>
+    </nav>
+  </details>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="film">
+    <picture><source srcset="/assets/poster-phone.webp" media="(max-width: 820px)"><img src="/assets/poster-wide.webp" alt="O Reaper se ajoelha ao lado da foice enquanto um cavaleiro gigante sai do fogo" width="1600" height="900" fetchpriority="high"></picture>
+    <video id="fight" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <button id="film-toggle" type="button" aria-label="Pausar o filme" hidden><span></span></button>
+  </div>
+  <div class="hero-words">
+    <img class="hero-mark" src="/assets/word.webp" alt="Gravemarked Online" width="720" height="143">
+    <h1 id="title" tabindex="-1">Todo túmulo tem um nome. Conquiste o seu.</h1>
+    <p>Um MMORPG medieval sombrio onde o combate vem primeiro e nada que dê poder é vendido, nunca.</p>
+    <div class="actions">
+      <a class="btn gold" href="#signup">Inscreva-se para os testes</a>
+      <a class="btn ghost" id="watch" href="/assets/fight-film.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Veja a luta completa</a>
+    </div>
+    <p class="film-note">Cinemática, não é jogabilidade.</p>
+  </div>
+</section>
+
+<section id="game" class="feature">
+  <div class="feature-art art-photo rise"><img src="/assets/reaper_front.webp" alt="O Reaper de frente: rosto de caveira sob o capuz, olhos brilhantes, a foice no ombro" width="900" height="1125" loading="lazy"></div>
+  <div class="feature-text rise">
+    <h2>Incontáveis batalhas, nenhuma igual à outra</h2>
+    <p>O combate é o coração de Gravemarked. Encadeie combos, monte sua rotação e marque seu inimigo, tudo sem parar de se mover. Uma boa ordem vence claramente o aperto aleatório de teclas.</p>
+    <ul class="ticks">
+      <li>Doze habilidades na sua barra, aprendidas em uma árvore com três caminhos por classe</li>
+      <li>Golpes pesados de duas mãos, lâminas duplas velozes e uma esquiva que interrompe qualquer habilidade</li>
+      <li>Sem câmera lenta e sem mira automática. A câmera é sua</li>
+      <li>Classes equilibradas para jogador contra jogador</li>
+    </ul>
+  </div>
+</section>
+
+<section class="feature flip">
+  <div class="feature-art art-warden rise"><img src="/assets/warden.webp" alt="O Thornbound Warden, um gigante imponente de armadura enferrujada e cheia de espinhos" width="620" height="1376" loading="lazy"></div>
+  <div class="feature-text rise">
+    <h2>Cace o que caça você</h2>
+    <p>Os elites têm o dobro da altura de um herói e lutam com poderes próprios. Os chefes de mundo precisam de quinze a vinte jogadores. Você lê um ataque olhando para o monstro, nunca por um círculo no chão.</p>
+    <ul class="ticks">
+      <li>Grupos de oito, com um formador de grupos que reúne os jogadores</li>
+      <li>Um elite de três estrelas exige de cinco a oito heróis. O nível conta: ninguém muito abaixo de um monstro consegue vencê-lo</li>
+      <li>Os caídos brilham na cor do seu melhor saque</li>
+      <li>O saque é decidido pelo servidor e vai para quem o mereceu</li>
+    </ul>
+  </div>
+</section>
+
+<section id="classes" class="band dark">
+  <h2>Escolha sua classe</h2>
+  <p class="center">Cada classe tem suas próprias habilidades, efeitos e sons. Toque na que você quer jogar.</p>
+  <div class="class-grid rise">
+    <a class="class-card first" href="#signup" data-class="Reaper"><h3>Reaper</h3><p class="weapon">Foice</p><p>Golpes pesados, luz de almas no corpo e na lâmina, e um salto que fecha dez metros.</p></a>
+    <a class="class-card" href="#signup" data-class="Ranger"><h3>Ranger</h3><p class="weapon">Arco</p><p>O caçador que decide a luta antes que ela chegue até ele.</p></a>
+    <a class="class-card" href="#signup" data-class="Cleric"><h3>Cleric</h3><p class="weapon">Poder sagrado</p><p>Causa dano e cura em área. Monte um curandeiro puro ou dano puro.</p></a>
+    <a class="class-card" href="#signup" data-class="Gladiator"><h3>Gladiator</h3><p class="weapon">Montante</p><p>Golpes pesados que quebram uma linha.</p></a>
+    <a class="class-card" href="#signup" data-class="Ninja"><h3>Ninja</h3><p class="weapon">Lâminas gêmeas</p><p>Invisibilidade, e cortes que deixam sombras negras e fumegantes.</p></a>
+    <a class="class-card" href="#signup" data-class="Brawler"><h3>Brawler</h3><p class="weapon">Punhos</p><p>De perto, rápido e implacável.</p></a>
+    <a class="class-card" href="#signup" data-class="Shaman"><h3>Shaman</h3><p class="weapon">Totens</p><p>Mais dano que cura, e pode ser montado dos dois jeitos.</p></a>
+    <div class="class-card soon-card"><h3>Mais a caminho</h3><p>Mais classes chegam antes do lançamento completo.</p></div>
+  </div>
+</section>
+
+<section id="world" class="band">
+  <h2>Uma terra pela qual vale a pena lutar</h2>
+  <p class="center">Mossvale é onde todo herói começa, e nunca pertence a ninguém. Além dela, as guildas são donas das cidades, cobram impostos nelas e lutam por elas toda semana.</p>
+  <div class="mosaic rise">
+    <figure class="wide"><a class="zoom" href="/assets/shot_reaper_castle.webp"><img src="/assets/shot_reaper_castle.webp" srcset="/assets/shot_reaper_castle-s.webp 860w, /assets/shot_reaper_castle.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="O Reaper na estrada para Mossvale, com as muralhas da cidade ao fundo" width="1600" height="900" loading="lazy"></a><figcaption>A estrada para Mossvale</figcaption></figure>
+    <figure class="wide hours">
+      <div class="hours-view" role="img" aria-label="O Reaper no rio abaixo das muralhas de Mossvale, de dia, ao pôr do sol e à noite">
+        <img src="/assets/shot_castle_river.webp" srcset="/assets/shot_castle_river-s.webp 860w, /assets/shot_castle_river.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1600" height="900" loading="lazy">
+        <img id="hour-sunset" src="/assets/hero_sunset.webp" srcset="/assets/hero_sunset-s.webp 860w, /assets/hero_sunset.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1600" height="900" loading="lazy">
+        <img id="hour-night" src="/assets/shot_night.webp" srcset="/assets/shot_night-s.webp 860w, /assets/shot_night.webp 1280w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1280" height="720" loading="lazy">
+      </div>
+      <label class="hours-control" hidden><span>Traga a noite para Mossvale</span><input id="hour" type="range" min="0" max="100" value="0" aria-valuetext="Dia"></label>
+    </figure>
+  </div>
+  <p class="note">Imagens do jogo em desenvolvimento.</p>
+  <div class="cards three rise">
+    <article><h3>Cavalgue e explore</h3><p>Chame seu lobo atroz e cruze a terra em alta velocidade. Corra a pé, nade nos rios com braçadas de verdade e siga a água até o oceano.</p></article>
+    <article><h3>Cace e colete</h3><p>Minere minério e pedra, derrube árvores, pesque, colha ervas e cace presas marcadas pelas peles. Caçar e esfolar são habilidades próprias.</p></article>
+    <article><h3>Processe e fabrique</h3><p>Cada material tem sua própria habilidade de processamento, e cada oficina sua própria tenda na cidade. O que você veste e carrega, você fez ou conquistou.</p></article>
+  </div>
+</section>
+
+<section id="factions" class="factions">
+  <h2>Oathcrown ou Gravesworn</h2>
+  <p class="center">Duas facções se enfrentam. Escolha o estandarte sob o qual você luta.</p>
+  <img src="/assets/factions.webp" srcset="/assets/factions-s.webp 860w, /assets/factions.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" alt="Os brasões das duas facções, Oathcrown e Gravesworn" width="1600" height="900" loading="lazy">
+</section>
+
+<section id="promise" class="band dark">
+  <h2>Nossa promessa</h2>
+  <ul class="promise rise">
+    <li><strong>Nada de pagar para vencer.</strong> A loja vende apenas trajes, aparências para montarias e espaços de personagem.</li>
+    <li><strong>Equipamento se conquista, nunca se compra.</strong> O melhor equipamento é no máximo 13 por cento mais forte que o equipamento normal.</li>
+    <li><strong>Sem trocas, sem mercado, sem vendedores de ouro.</strong> O que você carrega, você conquistou.</li>
+    <li><strong>O servidor decide.</strong> Dano, morte e saque são decididos pelo servidor, nunca pelo PC de um jogador.</li>
+    <li><strong>Os jogadores são ouvidos.</strong> Enquetes que são levadas a sério de verdade, e conteúdo novo todo mês depois do lançamento.</li>
+    <li><strong>Sem investidores.</strong> O jogo responde aos seus jogadores.</li>
+  </ul>
+</section>
+
+<section id="news" class="news">
+  <div class="wrap">
+    <h2>Últimas notícias</h2>
+    <div class="news-grid rise">
+      <article class="news-card lead-card">
+        <img src="/assets/shot_beach.webp" srcset="/assets/shot_beach-s.webp 860w, /assets/shot_beach.webp 1600w" sizes="(max-width: 980px) 100vw, 560px" alt="O Reaper em uma praia de areia escura, com ondas quebrando na margem" width="1600" height="900" loading="lazy">
+        <div><time datetime="2026-12-26">26 de dezembro de 2026</time><h3>O rio chega ao oceano</h3><p>A água em volta de Mossvale agora corre pela terra até uma costa com ondas de verdade, praias onde você pode caminhar e heróis que nadam de verdade.</p></div>
+      </article>
+      <article class="news-card"><div><time datetime="2026-12-26">26 de dezembro de 2026</time><h3>As inscrições para os testes estão abertas</h3><p>Coloque seu nome para testar Gravemarked Online. Escrevemos para você quando um teste começar.</p></div></article>
+      <article class="news-card"><div><time datetime="2026-12-24">24 de dezembro de 2026</time><h3>O Warden precisa de um grupo</h3><p>O Thornbound Warden é um elite de três estrelas. Ele exige de cinco a oito heróis do seu nível, e ninguém o derruba sozinho.</p></div></article>
+      <article class="news-card"><div><time datetime="2026-12-24">24 de dezembro de 2026</time><h3>Cace, esfole, processe, fabrique</h3><p>Cada material tem sua própria habilidade, de minério e toras a peixe, peles e ervas, e cada oficina tem sua própria tenda na cidade.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap" class="band">
+  <h2>Roteiro</h2>
+  <ol class="road rise">
+    <li class="now"><span class="when">Agora</span><h3>O coração do jogo</h3><p>O combate, as primeiras classes e Mossvale. Uma classe e uma habilidade de cada vez, cada uma testada antes da próxima.</p></li>
+    <li><span class="when">Junho de 2027</span><h3>Teste com amigos</h3><p>Cinco classes e Mossvale, jogadas com amigos próximos por este site e pelo nosso launcher.</p></li>
+    <li><span class="when">Até dezembro de 2028</span><h3>Acesso antecipado</h3><p>De seis a sete classes, guildas e cidades pelas quais lutar. Primeiro América do Norte e América do Sul.</p></li>
+    <li><span class="when">Lançamento completo</span><h3>O mundo inteiro</h3><p>Nível 70, pelo menos 80 horas de missões e fabricação, guerras de cidades toda semana e chefes de mundo.</p></li>
+    <li><span class="when">Mais tarde</span><h3>Steam</h3><p>Primeiro vêm nosso próprio site e nosso launcher. O Steam vem depois.</p></li>
+  </ol>
+</section>
+
+<section id="about" class="band dark">
+  <h2>Sobre nós</h2>
+  <p class="center big-text">Gravemarked Online é um jogo independente, feito sem investidores. Somos jogadores antes de tudo: estamos fazendo o MMORPG que queremos jogar, onde a habilidade e o tempo decidem quem é forte, e o dinheiro nunca.</p>
+  <div class="cards three rise">
+    <article><h3>O combate antes de tudo</h3><p>O combate é noventa por cento do jogo. Quando duas tarefas competem, o combate vem primeiro.</p></article>
+    <article><h3>Os jogadores decidem conosco</h3><p>Fazemos enquetes e as ouvimos de verdade. Os banimentos permanentes são mostrados publicamente todo mês.</p></article>
+    <article><h3>Preços justos</h3><p>Um preço único pelo jogo e uma assinatura mensal a partir do acesso antecipado. O ouro ganho no jogo pode pagar a assinatura e os trajes.</p></article>
+  </div>
+</section>
+
+<section id="signup" class="signup"><div class="signup-inner">
+  <h2>Inscreva-se para os testes</h2>
+  <p class="center">Deixe seus dados e escrevemos para você quando um teste abrir para a sua região. Depois você baixa nosso launcher, joga e nos diz o que achou. É grátis, e sua vaga não traz nenhuma obrigação.</p>
+  <form id="signup-form" class="signup-form" action="https://docs.google.com/forms/d/e/1FAIpQLSeAm5_a9fq2RMaFT-_Fzoj-tgtwClLatXDH3dYJoQi8pnxMvQ/formResponse" method="post" target="signup-sink" autocomplete="on">
+    <label>Nome ou apelido<input type="text" name="entry.1266303864" required maxlength="60" autocomplete="nickname"></label>
+    <label>E-mail<input type="email" name="entry.1184108178" required maxlength="120" autocomplete="email" inputmode="email"></label>
+    <label>Região<select name="entry.628157264" required>
+      <option value="">Escolha sua região</option><option value="North America">América do Norte</option><option value="Central America and Caribbean">América Central e Caribe</option><option value="South America">América do Sul</option><option value="Europe">Europa</option><option value="Asia">Ásia</option><option value="Middle East">Oriente Médio</option><option value="Africa">África</option><option value="Oceania">Oceania</option></select></label>
+    <label>País<input type="text" name="entry.1861582585" required maxlength="60" autocomplete="country-name"></label>
+    <label>Classe que você quer jogar<select id="signup-class" name="entry.2037158265">
+      <option value="">Ainda não sei</option><option>Reaper</option><option>Ranger</option><option>Cleric</option><option>Gladiator</option><option>Ninja</option><option>Brawler</option><option>Shaman</option></select></label>
+    <label>Onde você ouviu falar de nós?<select id="signup-heard" name="entry.719756023" required>
+      <option value="">Escolha uma opção</option><option>TikTok</option><option>Instagram</option><option>YouTube</option><option>Facebook</option><option>X</option><option>Discord</option><option>Reddit</option><option value="A friend">Um amigo</option><option value="Other">Outro</option></select></label>
+    <label class="trap" aria-hidden="true">Site<input type="text" id="signup-site" tabindex="-1" autocomplete="off"></label>
+    <label class="check"><input type="checkbox" required> Tenho 17 anos ou mais.</label>
+    <label class="check"><input type="checkbox" required> Concordo que Gravemarked Online guarde estes dados para entrar em contato comigo sobre os testes. Eles nunca são vendidos nem compartilhados.</label>
+    <button class="btn gold" type="submit">Inscreva-se para os testes</button>
+    <p id="signup-late" class="late" role="alert" tabindex="-1" hidden>Isso demorou demais. Verifique sua conexão e toque em Inscreva-se para os testes de novo.</p>
+    <p class="note">Para sair da lista, inscreva-se de novo com a palavra REMOVE como nome.</p>
+  </form>
+  <div id="signup-thanks" class="signup-thanks" tabindex="-1" hidden>
+    <h3>Seu nome está marcado</h3>
+    <p>Obrigado. Você está na lista de testes, e escrevemos para você quando um teste começar.</p>
+  </div>
+  <iframe id="signup-sink" name="signup-sink" class="sink" title="Inscrição" tabindex="-1" aria-hidden="true"></iframe>
+</div></section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><img src="/assets/logo_wide.webp" alt="Gravemarked Online" width="260" height="63" loading="lazy"><p>Um MMORPG medieval sombrio para jogadores a partir de 17 anos. Inglês, espanhol e português estão planejados.</p></div>
+    <nav aria-label="Rodapé"><a href="#game">Combate</a><a href="#classes">Classes</a><a href="#world">Mundo</a><a href="#factions">Facções</a><a href="#promise">Nossa promessa</a><a href="#news">Notícias</a><a href="#roadmap">Roteiro</a><a href="#about">Sobre nós</a></nav>
+  </div>
+  <p class="copy">&copy; 2026 Gravemarked Online</p>
+  <a class="made" href="https://wilderautomates.com" target="_blank" rel="noopener"><img src="/assets/wa-logo.svg" alt="" width="48" height="38" loading="lazy">Feito por Wilder Automates</a>
+</footer>
+
+<dialog id="show" aria-label="Tamanho completo"><button class="close" type="button" aria-label="Fechar"><span></span></button><div class="stage"></div></dialog>
+<script src="/lenis.min.js" defer></script>
+<script src="/site.js" defer></script>
+</body>
+</html>
