@@ -97,6 +97,7 @@
   });
   function thanks() { clearTimeout(timer); form.hidden = true; var t = $('#signup-thanks'); t.hidden = false; t.focus(); }
   sink.addEventListener('load', function () { if (sent) { thanks(); } });
+  $('#signup-lang').value = (document.documentElement.lang || 'en').slice(0, 2);
   form.addEventListener('submit', function (e) {
     if ($('#signup-site').value) { e.preventDefault(); return; }
     // Remove data-preview from the form to go live.
