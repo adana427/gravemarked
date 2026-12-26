@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gravemarked Online</title>
 <meta name="description" content="Gravemarked Online: a dark medieval MMORPG where combat comes first and nothing that gives power is ever sold.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; frame-src https://docs.google.com; base-uri 'none'; form-action https://docs.google.com">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="styles.css">
@@ -22,6 +22,7 @@
     <a href="#world">World</a>
     <a href="#roadmap">Roadmap</a>
     <a href="#about">About us</a>
+    <a class="nav-cta" href="#signup">Sign up</a>
     <!-- DOWNLOAD-NAV -->
   </nav>
 </header>
@@ -34,8 +35,8 @@
     <p class="tagline">Every grave has a name. Earn yours.</p>
     <p class="lead">A dark medieval MMORPG where combat comes first, gear is only earned, and nothing that gives power is ever sold.</p>
     <div class="actions">
-      <a class="btn gold big" href="#game">Discover the game</a>
-      <a class="btn ghost big" href="#roadmap">See the roadmap</a>
+      <a class="btn gold big" href="#signup">Sign up for testing</a>
+      <a class="btn ghost big" href="#game">Discover the game</a>
     </div>
   </div>
   <a class="scroll-cue" href="#news" aria-label="Scroll down"><span></span></a>
@@ -46,28 +47,28 @@
     <h2 class="left">Latest news</h2>
     <div class="news-grid">
       <article class="news-card lead-card">
-        <img src="assets/shot_lake.jpg" alt="" width="1280" height="720" loading="lazy">
-        <div><span class="tag">World</span><time datetime="2026-12-23">December 23, 2026</time>
-        <h3>The meadow comes alive</h3><p>Grass that moves in the wind, a river with a real current, a wide bridge into Mossvale and a 3D map.</p></div>
+        <img src="assets/shot_beach.jpg" alt="The Reaper on a dark sand beach, waves breaking on the shore" width="1920" height="1080" loading="lazy">
+        <div><span class="tag">World</span><time datetime="2026-12-26">December 26, 2026</time>
+        <h3>The river reaches the ocean</h3><p>The water around Mossvale now flows through the land to a coast with real waves, beaches you can walk onto, and heroes who truly swim.</p></div>
       </article>
       <article class="news-card">
-        <div><span class="tag">Monsters</span><time datetime="2026-12-23">December 23, 2026</time>
-        <h3>Meet the Thornbound Warden</h3><p>The first elite of Mossvale stands twice as tall as a hero. He slams with both fists and burns with his eyes.</p></div>
+        <div><span class="tag">Testing</span><time datetime="2026-12-26">December 26, 2026</time>
+        <h3>Sign-ups for testing are open</h3><p>Put your name down to test Gravemarked Online. <a href="#signup">Sign up here</a> and we write to you when a test begins.</p></div>
       </article>
       <article class="news-card">
-        <div><span class="tag">Systems</span><time datetime="2026-12-24">December 24, 2026</time>
-        <h3>Loot, death and outlaws</h3><p>Monsters drop valuables, not coins. Dying costs a share of them, and only outlaws can lose their gear.</p></div>
+        <div><span class="tag">Monsters</span><time datetime="2026-12-24">December 24, 2026</time>
+        <h3>The Warden needs a party</h3><p>The Thornbound Warden is a three-star elite. He takes five to eight heroes of his level, and nobody brings him down alone.</p></div>
       </article>
       <article class="news-card">
-        <div><span class="tag">Website</span><time datetime="2026-12-24">December 24, 2026</time>
-        <h3>Our own launcher</h3><p>The Gravemarked launcher checks every file against a signed list before the game starts.</p></div>
+        <div><span class="tag">Life skills</span><time datetime="2026-12-24">December 24, 2026</time>
+        <h3>Hunt, skin, process, craft</h3><p>Every material gets its own skill, from ore and logs to fish, hides and herbs, and every workshop has its own tent in town.</p></div>
       </article>
     </div>
   </div>
 </section>
 
 <section id="game" class="feature">
-  <div class="feature-art art-photo"><img src="assets/reaper_lake.jpg" alt="The Reaper in hood and cape, standing at the lake shore with the scythe" width="1000" height="1250" loading="lazy"></div>
+  <div class="feature-art art-photo"><img src="assets/reaper_front.jpg" alt="The Reaper from the front: skull face under the hood, glowing eyes, scythe on the shoulder" width="1000" height="1250" loading="lazy"></div>
   <div class="feature-text">
     <p class="kicker">Combat</p>
     <h2 class="left">Countless battles,<br>none of them the same</h2>
@@ -89,6 +90,7 @@
     <p>Elites stand twice as tall as a hero and fight with powers of their own. World bosses need fifteen to twenty players. You read an attack by watching the monster, never by a circle on the ground.</p>
     <ul class="ticks">
       <li>Parties of eight, with a group maker that brings players together</li>
+      <li>A three-star elite takes five to eight heroes. Level counts: nobody far below a monster can beat it</li>
       <li>The fallen glow in the colour of their best loot</li>
       <li>Loot is decided by the server and goes to those who earned it</li>
     </ul>
@@ -128,12 +130,24 @@
   <div class="rule"></div>
   <p class="center">Mossvale is where every hero starts, and it is never owned by anybody. Beyond it, guilds own the cities, tax them, and fight for them every week.</p>
   <div class="mosaic">
-    <figure class="wide"><img src="assets/shot_bridge.jpg" alt="A Reaper walks the bridge below the walls of Mossvale" width="1920" height="1080" loading="lazy"><figcaption>The bridge into Mossvale</figcaption></figure>
-    <figure><img src="assets/shot_noon.jpg" alt="The river below the city walls at noon" width="1280" height="720" loading="lazy"><figcaption>The river at noon</figcaption></figure>
-    <figure><img src="assets/shot_lake.jpg" alt="Old pillars standing in the lake" width="1280" height="720" loading="lazy"><figcaption>The lake shore</figcaption></figure>
+    <figure class="wide"><img src="assets/shot_reaper_castle.jpg" alt="The Reaper on the road to Mossvale, the city walls behind" width="1920" height="1080" loading="lazy"><figcaption>The road to Mossvale</figcaption></figure>
+    <figure><img src="assets/shot_beach.jpg" alt="The Reaper on a dark sand beach, waves breaking on the shore" width="1920" height="1080" loading="lazy"><figcaption>The coast</figcaption></figure>
+    <figure><img src="assets/shot_castle_river.jpg" alt="The Reaper at the river below the walls of Mossvale" width="1920" height="1080" loading="lazy"><figcaption>The river below Mossvale</figcaption></figure>
     <figure><img src="assets/shot_night.jpg" alt="The river below the city walls at night" width="1280" height="720" loading="lazy"><figcaption>The river at night</figcaption></figure>
   </div>
   <p class="note">Pictures from the game in development.</p>
+</section>
+
+<section id="life" class="band dark">
+  <p class="kicker center-k">Beyond the fight</p>
+  <h2>A world to live in</h2>
+  <div class="rule"></div>
+  <p class="center">The whole map is open, with no invisible walls. Walk it, ride it, swim it, and make your living from it.</p>
+  <div class="cards three">
+    <article><h3>Ride and roam</h3><p>Call your dire wolf and cross the land at speed. Sprint on foot, swim rivers with real strokes, and follow the water all the way to the ocean.</p></article>
+    <article><h3>Hunt and gather</h3><p>Mine ore and stone, fell trees, fish, pick herbs and hunt marked quarry for hides. Hunting and skinning are skills of their own.</p></article>
+    <article><h3>Process and craft</h3><p>Each material has its own processing skill, and each workshop its own tent in town. What you wear and carry, you made or earned.</p></article>
+  </div>
 </section>
 
 <section id="promise" class="band dark">
@@ -175,6 +189,40 @@
   </div>
 </section>
 
+<section id="signup" class="signup"><div class="signup-inner">
+  <p class="kicker center-k">Be among the first</p>
+  <h2>Sign up for testing</h2>
+  <div class="rule"></div>
+  <p class="center">We are gathering players for the first tests of Gravemarked Online. Leave your details and we write to you when a test begins. It is free, and your place holds no obligation.</p>
+  <ol class="steps">
+    <li><span class="step-n">1</span><h3>Sign up</h3><p>Leave your name, email and region below.</p></li>
+    <li><span class="step-n">2</span><h3>Get the call</h3><p>We write to you by email when a test opens for your region.</p></li>
+    <li><span class="step-n">3</span><h3>Play and be heard</h3><p>Download through our launcher, play, and tell us what you think.</p></li>
+  </ol>
+
+  <form id="signup-form" class="signup-form" action="https://docs.google.com/forms/d/e/1FAIpQLSeAm5_a9fq2RMaFT-_Fzoj-tgtwClLatXDH3dYJoQi8pnxMvQ/formResponse" method="post" target="signup-sink" autocomplete="on">
+    <label>Name or nickname<input type="text" name="entry.1266303864" required maxlength="60" autocomplete="nickname"></label>
+    <label>Email<input type="email" name="entry.1184108178" required maxlength="120" autocomplete="email"></label>
+    <label>Region<select name="entry.628157264" required>
+      <option value="">Choose your region</option><option>North America</option><option>Central America and Caribbean</option><option>South America</option><option>Europe</option><option>Asia</option><option>Middle East</option><option>Africa</option><option>Oceania</option></select></label>
+    <label>Country<input type="text" name="entry.1861582585" required maxlength="60" autocomplete="country-name"></label>
+    <label>Where did you hear about us?<select id="signup-heard" name="entry.719756023" required>
+      <option value="">Choose one</option><option>TikTok</option><option>Instagram</option><option>YouTube</option><option>Facebook</option><option>X</option><option>Discord</option><option>Reddit</option><option>A friend</option><option>Other</option></select></label>
+    <label>Class you want to play<select name="entry.2037158265">
+      <option value="">Not sure yet</option><option>Reaper</option><option>Ranger</option><option>Cleric</option><option>Gladiator</option><option>Ninja</option><option>Brawler</option><option>Shaman</option></select></label>
+    <label class="trap" aria-hidden="true">Website<input type="text" id="signup-site" tabindex="-1" autocomplete="off"></label>
+    <label class="check"><input type="checkbox" required> I am 17 or older.</label>
+    <label class="check"><input type="checkbox" required> I agree that Gravemarked Online keeps these details to contact me about testing. They are never sold or shared.</label>
+    <button class="btn gold big" type="submit">Join the test list</button>
+    <p class="note">To be removed from the list, sign up again with the word REMOVE as your name.</p>
+  </form>
+  <div id="signup-thanks" class="signup-thanks" hidden>
+    <h3>Your name is marked</h3>
+    <p>Thank you. You are on the test list, and we write to you when a test begins.</p>
+  </div>
+  <iframe name="signup-sink" class="sink" title="Sign-up" tabindex="-1" aria-hidden="true"></iframe>
+</div></section>
+
 <!-- DOWNLOAD-SECTION -->
 
 </main>
@@ -183,11 +231,12 @@
   <div class="wrap foot">
     <div><img src="assets/logo_wide.png" alt="Gravemarked Online" width="260" height="63"><p>A dark medieval MMORPG.<br>Combat first. Nothing that gives power is ever sold.</p></div>
     <nav aria-label="Footer"><h4>Game</h4><a href="#game">Combat</a><a href="#classes">Classes</a><a href="#factions">Factions</a><a href="#world">World</a></nav>
-    <nav aria-label="Footer"><h4>Studio</h4><a href="#news">News</a><a href="#roadmap">Roadmap</a><a href="#about">About us</a><a href="#promise">Our promise</a></nav>
+    <nav aria-label="Footer"><h4>Studio</h4><a href="#news">News</a><a href="#roadmap">Roadmap</a><a href="#signup">Sign up for testing</a><a href="#about">About us</a><a href="#promise">Our promise</a></nav>
     <div><h4>Players</h4><p class="small">For players aged 17 and up.<br>English, Spanish and Portuguese are planned.</p></div>
   </div>
   <p class="copy">&copy; 2026 Gravemarked Online. All rights reserved.</p>
 </footer>
 
+<script src="signup.js" defer></script>
 </body>
 </html>

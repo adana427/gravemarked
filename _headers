@@ -1,0 +1,15 @@
+# Security headers. This file format is read by Cloudflare Pages and Netlify.
+# On another host, set the same headers in that host's settings.
+/*
+  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; frame-src https://docs.google.com; base-uri 'none'; form-action https://docs.google.com; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+/release/*
+  Cache-Control: no-cache
+  Cross-Origin-Resource-Policy: cross-origin

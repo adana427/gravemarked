@@ -173,3 +173,31 @@ footer p { margin: 4px 0; font-size: 15px; }
   .foot { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .scroll-cue span { animation: none; } figure img, .news-card, .class-card, .btn { transition: none; } }
+
+/* sign-up for testing */
+nav a.nav-cta { color: #1a1305; background: linear-gradient(180deg, var(--gold-hi), var(--gold) 55%, var(--gold-lo)); padding: 7px 16px; border-radius: 3px; }
+nav a.nav-cta:hover { filter: brightness(1.12); }
+.signup-form { max-width: 820px; margin: 0 auto; padding: clamp(22px, 4vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 18px 24px;
+  border: 1px solid var(--line); border-top: 2px solid var(--gold); background: linear-gradient(180deg, rgba(24, 35, 59, .6), rgba(10, 15, 28, .75)); box-shadow: 0 24px 60px rgba(0, 0, 0, .45); }
+.signup-form label { display: flex; flex-direction: column; gap: 7px; font-family: "Cinzel", Georgia, serif; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+.signup-form input[type="text"], .signup-form input[type="email"], .signup-form select { font: 16px/1.4 "Segoe UI", system-ui, sans-serif; letter-spacing: 0; text-transform: none; color: var(--text);
+  background: var(--navy-0); border: 1px solid var(--gold-lo); border-radius: 3px; padding: 12px 14px; width: 100%; }
+.signup-form input:focus-visible, .signup-form select:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 1px; border-color: var(--gold); }
+.signup-form .check { grid-column: 1 / -1; flex-direction: row; align-items: flex-start; gap: 12px; font: 15.5px/1.5 "Segoe UI", system-ui, sans-serif; letter-spacing: 0; text-transform: none; color: var(--text); }
+.signup-form .check input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--gold); flex: none; }
+.signup-form button { grid-column: 1 / -1; justify-self: center; cursor: pointer; font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .06em; }
+.signup-form .note { grid-column: 1 / -1; margin: 0; }
+.signup-form .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.signup-thanks { max-width: 620px; margin: 0 auto; padding: 40px 28px; text-align: center; border: 1px solid var(--gold); background: linear-gradient(180deg, rgba(24, 35, 59, .6), rgba(10, 15, 28, .75)); }
+.signup-thanks h3 { margin: 0 0 10px; color: var(--gold-hi); font-size: 24px; text-transform: uppercase; }
+.signup-thanks p { margin: 0; }
+.sink { position: absolute; width: 0; height: 0; border: 0; visibility: hidden; }
+[hidden] { display: none !important; }
+@media (max-width: 620px) { .signup-form { grid-template-columns: 1fr; } }.signup { position: relative; background: linear-gradient(180deg, rgba(5, 7, 13, .88), rgba(5, 7, 13, .72) 35%, rgba(5, 7, 13, .93)), url("assets/shot_reaper_castle.jpg") center / cover no-repeat; border-block: 1px solid var(--line); }
+.signup-inner { max-width: 1112px; margin: 0 auto; padding: clamp(60px, 8vw, 104px) clamp(18px, 5vw, 64px); }
+.steps { list-style: none; padding: 0; margin: 0 auto 38px; max-width: 980px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.steps li { padding: 20px 20px 22px; text-align: center; border: 1px solid var(--line); background: rgba(10, 15, 28, .72); }
+.steps .step-n { font-family: "Cinzel", Georgia, serif; font-weight: 700; display: inline-block; width: 38px; height: 38px; line-height: 36px; border: 1px solid var(--gold); color: var(--gold-hi); border-radius: 50%; font-size: 17px; }
+.steps h3 { margin: 12px 0 6px; color: var(--gold-hi); font-size: 18px; text-transform: uppercase; }
+.steps p { margin: 0; font-size: 15.5px; }
+@media (max-width: 620px) { .steps { grid-template-columns: 1fr; } }
