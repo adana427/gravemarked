@@ -243,8 +243,11 @@ dialog::backdrop { background: var(--navy-0); }
 .lang a:hover { color: var(--text); }
 .lang a[aria-current] { color: var(--gold-hi); border-color: var(--line); }
 .top > .lang { display: none; }
-@media (min-width: 640px) { .top > .lang { display: flex; } }
+@media (min-width: 800px) { .top > .lang { display: flex; } }
+#menu nav.lang { flex-wrap: wrap; }
+html:lang(zh) h1, html:lang(zh) h2, html:lang(zh) h3, html:lang(zh) .btn { letter-spacing: .04em; }
 #menu nav.lang { position: static; inset: auto; display: flex; grid-column: 1 / -1; justify-content: center; padding: 12px 0 0; background: none; border: 0; box-shadow: none; }
 @media (max-width: 440px) { html:not(:lang(en)) .brand span { display: none; } }
 #menu nav .lang a { min-height: 44px; font-size: 14px; border: 1px solid transparent; }
 #menu nav .lang a[aria-current] { border-color: var(--line); }
+html:lang(zh) h1, html:lang(zh) h2 { text-wrap: balance; }

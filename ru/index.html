@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gravemarked Online | Тёмная средневековая MMORPG</title>
+<meta name="description" content="Gravemarked Online: тёмная средневековая MMORPG, где бой на первом месте, а то, что даёт силу, никогда не продаётся.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self'; frame-src https://docs.google.com; base-uri 'none'; form-action https://docs.google.com">
+<link rel="canonical" href="https://gravemarked.com/ru/">
+<link rel="alternate" hreflang="en" href="https://gravemarked.com/">
+<link rel="alternate" hreflang="es" href="https://gravemarked.com/es/">
+<link rel="alternate" hreflang="pt" href="https://gravemarked.com/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://gravemarked.com/zh/">
+<link rel="alternate" hreflang="ru" href="https://gravemarked.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://gravemarked.com/">
+<meta property="og:url" content="https://gravemarked.com/ru/">
+<meta property="og:locale" content="ru_RU">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#05070d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gravemarked Online: у каждой могилы есть имя. Заслужи своё.">
+<meta property="og:description" content="Тёмная средневековая MMORPG, где бой на первом месте. Запишись на тестирование.">
+<meta property="og:image" content="https://gravemarked.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.webp" type="image/webp">
+<link rel="preload" as="image" href="/assets/poster-phone.webp" media="(max-width: 820px)">
+<link rel="preload" as="image" href="/assets/poster-wide.webp" media="(min-width: 821px)">
+<link rel="stylesheet" href="/styles.css">
+<script src="/intro.js"></script>
+</head>
+<body>
+
+<div id="gate" role="dialog" aria-modal="true" aria-label="Gravemarked Online">
+  <div class="half up"><img src="/assets/crest.webp" alt="" width="720" height="508"></div>
+  <div class="half down"><img src="/assets/crest.webp" alt="" width="720" height="508"></div>
+  <svg class="crack" aria-hidden="true"><path class="haze"/><path class="glow"/><path class="core"/></svg>
+  <canvas aria-hidden="true"></canvas>
+  <div class="gate-words">
+    <img src="/assets/word.webp" alt="Gravemarked Online" width="720" height="143">
+    <p>У каждой могилы есть имя.</p>
+    <button id="gate-enter" class="btn gold" type="button"><span>Заслужи своё</span></button>
+  </div>
+  <i class="flash" aria-hidden="true"></i>
+</div>
+
+<svg class="scar" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 0 7 6 3 11 6 17 4 24 8 30 5 37 7 43 2 50 6 56 4 63 7 69 3 76 6 82 4 89 7 95 5 100"/></svg>
+<a class="skip" href="#home">Перейти к странице</a>
+<header class="top">
+  <a class="brand" href="#home"><img src="/assets/icon.webp" alt="" width="40" height="40"><span>Gravemarked</span></a>
+  <nav class="wide-nav" aria-label="Главное меню">
+    <a href="#game">Бой</a><a href="#classes">Классы</a><a href="#world">Мир</a><a href="#factions">Фракции</a><a href="#news">Новости</a><a href="#roadmap">План</a><a href="#about">О нас</a>
+  </nav>
+  <nav class="lang lang-top" aria-label="Language"><a href="/?lang=en" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a><a href="/pt/" lang="pt-BR" hreflang="pt">PT</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ru/" lang="ru" hreflang="ru" aria-current="page">RU</a></nav>
+  <a class="btn gold small-btn" href="#signup">Записаться</a>
+  <details id="menu">
+    <summary aria-label="Меню"><span></span></summary>
+    <nav aria-label="Меню для телефона">
+      <a href="#game">Бой</a><a href="#classes">Классы</a><a href="#world">Мир</a><a href="#factions">Фракции</a><a href="#news">Новости</a><a href="#promise">Наше обещание</a><a href="#roadmap">План</a><a href="#about">О нас</a><nav class="lang lang-menu" aria-label="Language"><a href="/?lang=en" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a><a href="/pt/" lang="pt-BR" hreflang="pt">PT</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ru/" lang="ru" hreflang="ru" aria-current="page">RU</a></nav>
+    </nav>
+  </details>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="film">
+    <picture><source srcset="/assets/poster-phone.webp" media="(max-width: 820px)"><img src="/assets/poster-wide.webp" alt="Reaper стоит на колене у своей косы, а из огня выходит рыцарь-великан" width="1600" height="900" fetchpriority="high"></picture>
+    <video id="fight" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <button id="film-toggle" type="button" aria-label="Остановить фильм" hidden><span></span></button>
+  </div>
+  <div class="hero-words">
+    <img class="hero-mark" src="/assets/word.webp" alt="Gravemarked Online" width="720" height="143">
+    <h1 id="title" tabindex="-1">У каждой могилы есть имя. Заслужи своё.</h1>
+    <p>Тёмная средневековая MMORPG, где бой на первом месте, а то, что даёт силу, никогда не продаётся.</p>
+    <div class="actions">
+      <a class="btn gold" href="#signup">Записаться на тест</a>
+      <a class="btn ghost" id="watch" href="/assets/fight-film.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Смотреть весь бой</a>
+    </div>
+    <p class="film-note">Кинематографический ролик, не игровой процесс.</p>
+  </div>
+</section>
+
+<section id="game" class="feature">
+  <div class="feature-art art-photo rise"><img src="/assets/reaper_front.webp" alt="Reaper спереди: лицо-череп под капюшоном, светящиеся глаза, коса на плече" width="900" height="1125" loading="lazy"></div>
+  <div class="feature-text rise">
+    <h2>Бесчисленные битвы, и ни одна не похожа на другую</h2>
+    <p>Бой — сердце Gravemarked. Связывай комбо, выстраивай ротацию и помечай врага, не переставая двигаться. Правильный порядок явно сильнее случайных нажатий.</p>
+    <ul class="ticks">
+      <li>Двенадцать умений на панели, изучаемых в древе с тремя путями для каждого класса</li>
+      <li>Тяжёлые двуручные удары, быстрые парные клинки и уклонение, прерывающее любое умение</li>
+      <li>Никакого замедления и никакого автоприцела. Камера принадлежит тебе</li>
+      <li>Классы сбалансированы для боя игрока против игрока</li>
+    </ul>
+  </div>
+</section>
+
+<section class="feature flip">
+  <div class="feature-art art-warden rise"><img src="/assets/warden.webp" alt="Thornbound Warden — огромный великан в ржавых шипастых доспехах" width="620" height="1376" loading="lazy"></div>
+  <div class="feature-text rise">
+    <h2>Охоться на тех, кто охотится на тебя</h2>
+    <p>Элитные монстры вдвое выше героя и сражаются собственными силами. Мировым боссам нужно от пятнадцати до двадцати игроков. Атаку читаешь, глядя на монстра, а не по кругу на земле.</p>
+    <ul class="ticks">
+      <li>Группы по восемь человек и поиск группы, который собирает игроков вместе</li>
+      <li>На трёхзвёздного элитного монстра нужно от пяти до восьми героев. Уровень важен: тот, кто намного ниже монстра, его не победит</li>
+      <li>Павшие светятся цветом своей лучшей добычи</li>
+      <li>Добычу определяет сервер, и она достаётся тем, кто её заслужил</li>
+    </ul>
+  </div>
+</section>
+
+<section id="classes" class="band dark">
+  <h2>Выбери свой класс</h2>
+  <p class="center">У каждого класса свои умения, эффекты и звуки. Нажми на тот, за который хочешь играть.</p>
+  <div class="class-grid rise">
+    <a class="class-card first" href="#signup" data-class="Reaper"><h3>Reaper</h3><p class="weapon">Коса</p><p>Тяжёлые удары, свет душ на теле и клинке и прыжок на десять метров к врагу.</p></a>
+    <a class="class-card" href="#signup" data-class="Ranger"><h3>Ranger</h3><p class="weapon">Лук</p><p>Охотник, который решает исход боя раньше, чем бой до него дойдёт.</p></a>
+    <a class="class-card" href="#signup" data-class="Cleric"><h3>Cleric</h3><p class="weapon">Святая сила</p><p>Наносит урон и лечит по области. Собери чистого лекаря или чистый урон.</p></a>
+    <a class="class-card" href="#signup" data-class="Gladiator"><h3>Gladiator</h3><p class="weapon">Двуручный меч</p><p>Тяжёлые удары, которые ломают строй.</p></a>
+    <a class="class-card" href="#signup" data-class="Ninja"><h3>Ninja</h3><p class="weapon">Парные клинки</p><p>Невидимость и удары, оставляющие чёрные дымящиеся тени.</p></a>
+    <a class="class-card" href="#signup" data-class="Brawler"><h3>Brawler</h3><p class="weapon">Кулаки</p><p>Вплотную, быстро и беспощадно.</p></a>
+    <a class="class-card" href="#signup" data-class="Shaman"><h3>Shaman</h3><p class="weapon">Тотемы</p><p>Больше урона, чем лечения, но собрать можно и так, и так.</p></a>
+    <div class="class-card soon-card"><h3>Будут и другие</h3><p>До полного выхода появятся новые классы.</p></div>
+  </div>
+</section>
+
+<section id="world" class="band">
+  <h2>Земля, за которую стоит сражаться</h2>
+  <p class="center">Mossvale — место, где начинает каждый герой, и он никогда никому не принадлежит. За его пределами гильдии владеют городами, собирают в них налоги и каждую неделю сражаются за них.</p>
+  <div class="mosaic rise">
+    <figure class="wide"><a class="zoom" href="/assets/shot_reaper_castle.webp"><img src="/assets/shot_reaper_castle.webp" srcset="/assets/shot_reaper_castle-s.webp 860w, /assets/shot_reaper_castle.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="Reaper на дороге в Mossvale, позади городские стены" width="1600" height="900" loading="lazy"></a><figcaption>Дорога в Mossvale</figcaption></figure>
+    <figure class="wide hours">
+      <div class="hours-view" role="img" aria-label="Reaper у реки под стенами Mossvale: днём, на закате и ночью">
+        <img src="/assets/shot_castle_river.webp" srcset="/assets/shot_castle_river-s.webp 860w, /assets/shot_castle_river.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1600" height="900" loading="lazy">
+        <img id="hour-sunset" src="/assets/hero_sunset.webp" srcset="/assets/hero_sunset-s.webp 860w, /assets/hero_sunset.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1600" height="900" loading="lazy">
+        <img id="hour-night" src="/assets/shot_night.webp" srcset="/assets/shot_night-s.webp 860w, /assets/shot_night.webp 1280w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1280" height="720" loading="lazy">
+      </div>
+      <label class="hours-control" hidden><span>Приведи ночь в Mossvale</span><input id="hour" type="range" min="0" max="100" value="0" aria-valuetext="День"></label>
+    </figure>
+  </div>
+  <p class="note">Изображения из игры в разработке.</p>
+  <div class="cards three rise">
+    <article><h3>Скачи и странствуй</h3><p>Призови своего лютого волка и мчись через земли. Беги со всех ног, переплывай реки настоящими гребками и следуй за водой до самого океана.</p></article>
+    <article><h3>Охоться и собирай</h3><p>Добывай руду и камень, вали деревья, лови рыбу, собирай травы и охоться на помеченную дичь ради шкур. Охота и свежевание — отдельные навыки.</p></article>
+    <article><h3>Обрабатывай и создавай</h3><p>У каждого материала свой навык обработки, а у каждой мастерской — своя палатка в городе. Всё, что ты носишь, ты сделал или заслужил сам.</p></article>
+  </div>
+</section>
+
+<section id="factions" class="factions">
+  <h2>Oathcrown или Gravesworn</h2>
+  <p class="center">Две фракции противостоят друг другу. Выбери знамя, под которым будешь сражаться.</p>
+  <img src="/assets/factions.webp" srcset="/assets/factions-s.webp 860w, /assets/factions.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" alt="Гербы двух фракций, Oathcrown и Gravesworn" width="1600" height="900" loading="lazy">
+</section>
+
+<section id="promise" class="band dark">
+  <h2>Наше обещание</h2>
+  <ul class="promise rise">
+    <li><strong>Никакого «плати и побеждай».</strong> В магазине продаются только наряды, облики для ездовых животных и слоты персонажей.</li>
+    <li><strong>Снаряжение зарабатывают, а не покупают.</strong> Лучшее снаряжение сильнее обычного не более чем на 13 процентов.</li>
+    <li><strong>Без торговли, без рынка, без продавцов золота.</strong> Всё, что ты носишь с собой, ты заслужил.</li>
+    <li><strong>Решает сервер.</strong> Урон, смерть и добычу определяет сервер, а не компьютер игрока.</li>
+    <li><strong>Игроков слышат.</strong> Опросы, к которым действительно прислушиваются, и новый контент каждый месяц после выхода.</li>
+    <li><strong>Без инвесторов.</strong> Игра отвечает только перед своими игроками.</li>
+  </ul>
+</section>
+
+<section id="news" class="news">
+  <div class="wrap">
+    <h2>Последние новости</h2>
+    <div class="news-grid rise">
+      <article class="news-card lead-card">
+        <img src="/assets/shot_beach.webp" srcset="/assets/shot_beach-s.webp 860w, /assets/shot_beach.webp 1600w" sizes="(max-width: 980px) 100vw, 560px" alt="Reaper на пляже с тёмным песком, волны разбиваются о берег" width="1600" height="900" loading="lazy">
+        <div><time datetime="2026-12-26">26 декабря 2026 г.</time><h3>Река дошла до океана</h3><p>Вода вокруг Mossvale теперь течёт через земли к побережью с настоящими волнами, пляжами, на которые можно выйти, и героями, которые по-настоящему плавают.</p></div>
+      </article>
+      <article class="news-card"><div><time datetime="2026-12-26">26 декабря 2026 г.</time><h3>Запись на тестирование открыта</h3><p>Оставь своё имя, чтобы протестировать Gravemarked Online. Мы напишем тебе, когда начнётся тест.</p></div></article>
+      <article class="news-card"><div><time datetime="2026-12-24">24 декабря 2026 г.</time><h3>На Warden нужна группа</h3><p>Thornbound Warden — трёхзвёздный элитный монстр. На него нужно от пяти до восьми героев его уровня, и в одиночку его никто не одолеет.</p></div></article>
+      <article class="news-card"><div><time datetime="2026-12-24">24 декабря 2026 г.</time><h3>Охоться, свежуй, обрабатывай, создавай</h3><p>У каждого материала свой навык, от руды и брёвен до рыбы, шкур и трав, а у каждой мастерской — своя палатка в городе.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap" class="band">
+  <h2>План</h2>
+  <ol class="road rise">
+    <li class="now"><span class="when">Сейчас</span><h3>Сердце игры</h3><p>Бой, первые классы и Mossvale. По одному классу и одному умению за раз, каждое проверяется перед следующим.</p></li>
+    <li><span class="when">Июнь 2027</span><h3>Тест с друзьями</h3><p>Пять классов и Mossvale, игра с близкими друзьями через этот сайт и наш лаунчер.</p></li>
+    <li><span class="when">До декабря 2028</span><h3>Ранний доступ</h3><p>От шести до семи классов, гильдии и города, за которые можно сражаться. Сначала Северная и Южная Америка.</p></li>
+    <li><span class="when">Полный выход</span><h3>Весь мир</h3><p>70-й уровень, не менее 80 часов заданий и ремесла, еженедельные войны за города и мировые боссы.</p></li>
+    <li><span class="when">Позже</span><h3>Steam</h3><p>Сначала наш собственный сайт и лаунчер. Steam — потом.</p></li>
+  </ol>
+</section>
+
+<section id="about" class="band dark">
+  <h2>О нас</h2>
+  <p class="center big-text">Gravemarked Online — независимая игра, созданная без инвесторов. Мы прежде всего игроки: мы делаем MMORPG, в которую хотим играть сами, где мастерство и время решают, кто силён, а деньги — никогда.</p>
+  <div class="cards three rise">
+    <article><h3>Бой превыше всего</h3><p>Бой — это девяносто процентов игры. Когда две задачи спорят за очередь, бой идёт первым.</p></article>
+    <article><h3>Игроки решают вместе с нами</h3><p>Мы проводим опросы и действительно к ним прислушиваемся. Постоянные блокировки публикуются открыто каждый месяц.</p></article>
+    <article><h3>Честные цены</h3><p>Одна цена за игру и ежемесячная подписка начиная с раннего доступа. Золотом, заработанным в игре, можно оплатить подписку и наряды.</p></article>
+  </div>
+</section>
+
+<section id="signup" class="signup"><div class="signup-inner">
+  <h2>Записаться на тест</h2>
+  <p class="center">Оставь свои данные, и мы напишем тебе, когда откроется тест для твоего региона. Затем ты скачаешь наш лаунчер, поиграешь и расскажешь нам, что думаешь. Это бесплатно и ни к чему тебя не обязывает.</p>
+  <form id="signup-form" class="signup-form" action="https://docs.google.com/forms/d/e/1FAIpQLSeAm5_a9fq2RMaFT-_Fzoj-tgtwClLatXDH3dYJoQi8pnxMvQ/formResponse" method="post" target="signup-sink" autocomplete="on">
+    <label>Имя или ник<input type="text" name="entry.1266303864" required maxlength="60" autocomplete="nickname"></label>
+    <label>Электронная почта<input type="email" name="entry.1184108178" required maxlength="120" autocomplete="email" inputmode="email"></label>
+    <label>Регион<select name="entry.628157264" required>
+      <option value="">Выбери свой регион</option><option value="North America">Северная Америка</option><option value="Central America and Caribbean">Центральная Америка и Карибы</option><option value="South America">Южная Америка</option><option value="Europe">Европа</option><option value="Asia">Азия</option><option value="Middle East">Ближний Восток</option><option value="Africa">Африка</option><option value="Oceania">Океания</option></select></label>
+    <label>Страна<input type="text" name="entry.1861582585" required maxlength="60" autocomplete="country-name"></label>
+    <label>Класс, за который хочешь играть<select id="signup-class" name="entry.2037158265">
+      <option value="">Пока не знаю</option><option>Reaper</option><option>Ranger</option><option>Cleric</option><option>Gladiator</option><option>Ninja</option><option>Brawler</option><option>Shaman</option></select></label>
+    <label>Откуда ты о нас узнал?<select id="signup-heard" name="entry.719756023" required>
+      <option value="">Выбери вариант</option><option>TikTok</option><option>Instagram</option><option>YouTube</option><option>Facebook</option><option>X</option><option>Discord</option><option>Reddit</option><option value="A friend">От друга</option><option value="Other">Другое</option></select></label>
+    <label class="trap" aria-hidden="true">Сайт<input type="text" id="signup-site" tabindex="-1" autocomplete="off"></label>
+    <label class="check"><input type="checkbox" required> Мне 17 лет или больше.</label>
+    <label class="check"><input type="checkbox" required> Я согласен, что Gravemarked Online хранит эти данные, чтобы связаться со мной по поводу тестирования. Они никогда не продаются и не передаются.</label>
+    <button class="btn gold" type="submit">Записаться на тест</button>
+    <p id="signup-late" class="late" role="alert" tabindex="-1" hidden>Это заняло слишком много времени. Проверь соединение и нажми «Записаться на тест» ещё раз.</p>
+    <p class="note">Чтобы тебя убрали из списка, запишись ещё раз со словом REMOVE вместо имени.</p>
+  </form>
+  <div id="signup-thanks" class="signup-thanks" tabindex="-1" hidden>
+    <h3>Твоё имя отмечено</h3>
+    <p>Спасибо. Ты в списке тестеров, и мы напишем тебе, когда начнётся тест.</p>
+  </div>
+  <iframe id="signup-sink" name="signup-sink" class="sink" title="Запись" tabindex="-1" aria-hidden="true"></iframe>
+</div></section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><img src="/assets/logo_wide.webp" alt="Gravemarked Online" width="260" height="63" loading="lazy"><p>Тёмная средневековая MMORPG для игроков от 17 лет. Планируются английский, испанский, португальский, упрощённый китайский и русский языки.</p></div>
+    <nav aria-label="Нижняя часть страницы"><a href="#game">Бой</a><a href="#classes">Классы</a><a href="#world">Мир</a><a href="#factions">Фракции</a><a href="#promise">Наше обещание</a><a href="#news">Новости</a><a href="#roadmap">План</a><a href="#about">О нас</a></nav>
+  </div>
+  <p class="copy">&copy; 2026 Gravemarked Online</p>
+  <a class="made" href="https://wilderautomates.com" target="_blank" rel="noopener"><img src="/assets/wa-logo.svg" alt="" width="48" height="38" loading="lazy">Сделано Wilder Automates</a>
+</footer>
+
+<dialog id="show" aria-label="Полный размер"><button class="close" type="button" aria-label="Закрыть"><span></span></button><div class="stage"></div></dialog>
+<script src="/lenis.min.js" defer></script>
+<script src="/site.js" defer></script>
+</body>
+</html>

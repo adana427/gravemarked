@@ -7,7 +7,9 @@
   var WORDS = {
     en: { play: 'Play the film', pause: 'Pause the film', day: 'Day', sunset: 'Sunset', night: 'Night', send: 'Sign up for testing', sending: 'Sending', preview: 'This is a preview, so nothing was sent. On the real site the thank-you message shows here.' },
     es: { play: 'Reproducir la pel\u00edcula', pause: 'Pausar la pel\u00edcula', day: 'D\u00eda', sunset: 'Atardecer', night: 'Noche', send: 'Inscr\u00edbete para las pruebas', sending: 'Enviando', preview: 'Esto es una vista previa, as\u00ed que no se envi\u00f3 nada. En el sitio real aqu\u00ed aparece el mensaje de agradecimiento.' },
-    pt: { play: 'Reproduzir o filme', pause: 'Pausar o filme', day: 'Dia', sunset: 'P\u00f4r do sol', night: 'Noite', send: 'Inscreva-se para os testes', sending: 'Enviando', preview: 'Isto \u00e9 uma pr\u00e9via, ent\u00e3o nada foi enviado. No site real a mensagem de agradecimento aparece aqui.' }
+    pt: { play: 'Reproduzir o filme', pause: 'Pausar o filme', day: 'Dia', sunset: 'P\u00f4r do sol', night: 'Noite', send: 'Inscreva-se para os testes', sending: 'Enviando', preview: 'Isto \u00e9 uma pr\u00e9via, ent\u00e3o nada foi enviado. No site real a mensagem de agradecimento aparece aqui.' },
+    zh: { play: '\u64ad\u653e\u5f71\u7247', pause: '\u6682\u505c\u5f71\u7247', day: '\u767d\u5929', sunset: '\u65e5\u843d', night: '\u591c\u665a', send: '\u62a5\u540d\u53c2\u52a0\u6d4b\u8bd5', sending: '\u53d1\u9001\u4e2d', preview: '\u8fd9\u662f\u9884\u89c8\uff0c\u6ca1\u6709\u53d1\u9001\u4efb\u4f55\u5185\u5bb9\u3002' },
+    ru: { play: '\u0412\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0444\u0438\u043b\u044c\u043c', pause: '\u041e\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c \u0444\u0438\u043b\u044c\u043c', day: '\u0414\u0435\u043d\u044c', sunset: '\u0417\u0430\u043a\u0430\u0442', night: '\u041d\u043e\u0447\u044c', send: '\u0417\u0430\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f \u043d\u0430 \u0442\u0435\u0441\u0442', sending: '\u041e\u0442\u043f\u0440\u0430\u0432\u043a\u0430', preview: '\u042d\u0442\u043e \u043f\u0440\u0435\u0434\u043f\u0440\u043e\u0441\u043c\u043e\u0442\u0440, \u043d\u0438\u0447\u0435\u0433\u043e \u043d\u0435 \u043e\u0442\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u043e.' }
   };
   var W = WORDS[(document.documentElement.lang || 'en').slice(0, 2)] || WORDS.en;
 
@@ -91,7 +93,7 @@
   /* Language switch: remembers the choice and keeps the "from" of a social link. */
   document.querySelectorAll('.lang a').forEach(function (a) {
     if (known[from]) { a.href = a.getAttribute('href') + (a.getAttribute('href').indexOf('?') < 0 ? '?' : '&') + 'from=' + from; }
-    a.addEventListener('click', function (e) { e.stopPropagation(); try { localStorage.setItem('gm-lang', a.lang); } catch (e) { /* storage blocked */ } });
+    a.addEventListener('click', function (e) { e.stopPropagation(); try { localStorage.setItem('gm-lang', a.lang.slice(0, 2)); } catch (e) { /* storage blocked */ } });
   });
   function thanks() { clearTimeout(timer); form.hidden = true; var t = $('#signup-thanks'); t.hidden = false; t.focus(); }
   sink.addEventListener('load', function () { if (sent) { thanks(); } });

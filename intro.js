@@ -9,7 +9,7 @@
     try { localStorage.setItem('gm-lang', 'en'); } catch (e) { /* storage blocked */ }
   } else if (location.pathname === '/' || location.pathname === '/index.html') {
     var speak = choice || (navigator.language || '').slice(0, 2).toLowerCase();
-    if (speak === 'es' || speak === 'pt') { location.replace('/' + speak + '/' + location.search + location.hash); return; }
+    if (speak === 'es' || speak === 'pt' || speak === 'zh' || speak === 'ru') { location.replace('/' + speak + '/' + location.search + location.hash); return; }
   }
   var root = document.documentElement, KEY = 'gm-intro';
   var seen = false;

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gravemarked Online | 黑暗中世纪 MMORPG</title>
+<meta name="description" content="Gravemarked Online：一款黑暗中世纪 MMORPG，战斗至上，任何带来力量的东西都绝不出售。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self'; frame-src https://docs.google.com; base-uri 'none'; form-action https://docs.google.com">
+<link rel="canonical" href="https://gravemarked.com/zh/">
+<link rel="alternate" hreflang="en" href="https://gravemarked.com/">
+<link rel="alternate" hreflang="es" href="https://gravemarked.com/es/">
+<link rel="alternate" hreflang="pt" href="https://gravemarked.com/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://gravemarked.com/zh/">
+<link rel="alternate" hreflang="ru" href="https://gravemarked.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://gravemarked.com/">
+<meta property="og:url" content="https://gravemarked.com/zh/">
+<meta property="og:locale" content="zh_CN">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#05070d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gravemarked Online：每座坟墓都有一个名字。赢得你的名字。">
+<meta property="og:description" content="一款战斗至上的黑暗中世纪 MMORPG。报名参加测试。">
+<meta property="og:image" content="https://gravemarked.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.webp" type="image/webp">
+<link rel="preload" as="image" href="/assets/poster-phone.webp" media="(max-width: 820px)">
+<link rel="preload" as="image" href="/assets/poster-wide.webp" media="(min-width: 821px)">
+<link rel="stylesheet" href="/styles.css">
+<script src="/intro.js"></script>
+</head>
+<body>
+
+<div id="gate" role="dialog" aria-modal="true" aria-label="Gravemarked Online">
+  <div class="half up"><img src="/assets/crest.webp" alt="" width="720" height="508"></div>
+  <div class="half down"><img src="/assets/crest.webp" alt="" width="720" height="508"></div>
+  <svg class="crack" aria-hidden="true"><path class="haze"/><path class="glow"/><path class="core"/></svg>
+  <canvas aria-hidden="true"></canvas>
+  <div class="gate-words">
+    <img src="/assets/word.webp" alt="Gravemarked Online" width="720" height="143">
+    <p>每座坟墓都有一个名字。</p>
+    <button id="gate-enter" class="btn gold" type="button"><span>赢得你的名字</span></button>
+  </div>
+  <i class="flash" aria-hidden="true"></i>
+</div>
+
+<svg class="scar" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 0 7 6 3 11 6 17 4 24 8 30 5 37 7 43 2 50 6 56 4 63 7 69 3 76 6 82 4 89 7 95 5 100"/></svg>
+<a class="skip" href="#home">跳到页面内容</a>
+<header class="top">
+  <a class="brand" href="#home"><img src="/assets/icon.webp" alt="" width="40" height="40"><span>Gravemarked</span></a>
+  <nav class="wide-nav" aria-label="主导航">
+    <a href="#game">战斗</a><a href="#classes">职业</a><a href="#world">世界</a><a href="#factions">阵营</a><a href="#news">新闻</a><a href="#roadmap">路线图</a><a href="#about">关于我们</a>
+  </nav>
+  <nav class="lang lang-top" aria-label="Language"><a href="/?lang=en" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a><a href="/pt/" lang="pt-BR" hreflang="pt">PT</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a><a href="/ru/" lang="ru" hreflang="ru">RU</a></nav>
+  <a class="btn gold small-btn" href="#signup">报名</a>
+  <details id="menu">
+    <summary aria-label="菜单"><span></span></summary>
+    <nav aria-label="手机导航">
+      <a href="#game">战斗</a><a href="#classes">职业</a><a href="#world">世界</a><a href="#factions">阵营</a><a href="#news">新闻</a><a href="#promise">我们的承诺</a><a href="#roadmap">路线图</a><a href="#about">关于我们</a><nav class="lang lang-menu" aria-label="Language"><a href="/?lang=en" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a><a href="/pt/" lang="pt-BR" hreflang="pt">PT</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a><a href="/ru/" lang="ru" hreflang="ru">RU</a></nav>
+    </nav>
+  </details>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="film">
+    <picture><source srcset="/assets/poster-phone.webp" media="(max-width: 820px)"><img src="/assets/poster-wide.webp" alt="Reaper 跪在他的镰刀旁，一名巨人骑士从火焰中走出" width="1600" height="900" fetchpriority="high"></picture>
+    <video id="fight" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <button id="film-toggle" type="button" aria-label="暂停影片" hidden><span></span></button>
+  </div>
+  <div class="hero-words">
+    <img class="hero-mark" src="/assets/word.webp" alt="Gravemarked Online" width="720" height="143">
+    <h1 id="title" tabindex="-1">每座坟墓都有一个名字。赢得你的名字。</h1>
+    <p>一款黑暗中世纪 MMORPG，战斗至上，任何带来力量的东西都绝不出售。</p>
+    <div class="actions">
+      <a class="btn gold" href="#signup">报名参加测试</a>
+      <a class="btn ghost" id="watch" href="/assets/fight-film.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>观看完整战斗</a>
+    </div>
+    <p class="film-note">过场动画，非实际游戏画面。</p>
+  </div>
+</section>
+
+<section id="game" class="feature">
+  <div class="feature-art art-photo rise"><img src="/assets/reaper_front.webp" alt="Reaper 正面：兜帽下的骷髅面孔，发光的双眼，镰刀扛在肩上" width="900" height="1125" loading="lazy"></div>
+  <div class="feature-text rise">
+    <h2>无数场战斗，没有一场相同</h2>
+    <p>战斗是 Gravemarked 的核心。衔接连招，打造你的输出循环，标记你的敌人，全程保持移动。好的出招顺序明显胜过胡乱按键。</p>
+    <ul class="ticks">
+      <li>技能栏上有十二个技能，在每个职业拥有三条路线的技能树中学习</li>
+      <li>沉重的双手挥击，迅捷的双刃，以及能打断任何技能的闪避</li>
+      <li>没有慢动作，没有自动瞄准。镜头由你掌控</li>
+      <li>为玩家对战而平衡的职业</li>
+    </ul>
+  </div>
+</section>
+
+<section class="feature flip">
+  <div class="feature-art art-warden rise"><img src="/assets/warden.webp" alt="Thornbound Warden，一个身披生锈尖刺铠甲的高大巨人" width="620" height="1376" loading="lazy"></div>
+  <div class="feature-text rise">
+    <h2>猎杀那些猎杀你的东西</h2>
+    <p>精英怪有英雄的两倍高，并拥有自己的力量。世界首领需要十五到二十名玩家。你要靠观察怪物来判断攻击，而不是看地上的圆圈。</p>
+    <ul class="ticks">
+      <li>八人队伍，配有把玩家聚到一起的组队工具</li>
+      <li>三星精英需要五到八名英雄。等级很重要：等级远低于怪物的人无法战胜它</li>
+      <li>倒下的敌人会发出其最佳战利品颜色的光</li>
+      <li>战利品由服务器决定，归属于赢得它的人</li>
+    </ul>
+  </div>
+</section>
+
+<section id="classes" class="band dark">
+  <h2>选择你的职业</h2>
+  <p class="center">每个职业都有自己的技能、特效和音效。点击你想玩的职业。</p>
+  <div class="class-grid rise">
+    <a class="class-card first" href="#signup" data-class="Reaper"><h3>Reaper</h3><p class="weapon">镰刀</p><p>沉重的挥击，身体与刀刃上的灵魂之光，以及一次拉近十米的跳跃。</p></a>
+    <a class="class-card" href="#signup" data-class="Ranger"><h3>Ranger</h3><p class="weapon">弓</p><p>在战斗逼近之前就决定胜负的猎人。</p></a>
+    <a class="class-card" href="#signup" data-class="Cleric"><h3>Cleric</h3><p class="weapon">神圣之力</p><p>范围伤害与范围治疗。可以打造成纯治疗或纯输出。</p></a>
+    <a class="class-card" href="#signup" data-class="Gladiator"><h3>Gladiator</h3><p class="weapon">巨剑</p><p>足以击破阵线的沉重挥击。</p></a>
+    <a class="class-card" href="#signup" data-class="Ninja"><h3>Ninja</h3><p class="weapon">双刃</p><p>隐身，以及留下黑色冒烟暗影的斩击。</p></a>
+    <a class="class-card" href="#signup" data-class="Brawler"><h3>Brawler</h3><p class="weapon">拳头</p><p>贴身、迅猛、毫不留情。</p></a>
+    <a class="class-card" href="#signup" data-class="Shaman"><h3>Shaman</h3><p class="weapon">图腾</p><p>伤害多于治疗，两种打法都可以。</p></a>
+    <div class="class-card soon-card"><h3>更多职业即将到来</h3><p>正式发布前还会加入更多职业。</p></div>
+  </div>
+</section>
+
+<section id="world" class="band">
+  <h2>一片值得为之而战的土地</h2>
+  <p class="center">Mossvale 是每位英雄的起点，它永远不属于任何人。在它之外，公会拥有城市、在城中征税，并且每周为它们而战。</p>
+  <div class="mosaic rise">
+    <figure class="wide"><a class="zoom" href="/assets/shot_reaper_castle.webp"><img src="/assets/shot_reaper_castle.webp" srcset="/assets/shot_reaper_castle-s.webp 860w, /assets/shot_reaper_castle.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="Reaper 在通往 Mossvale 的路上，身后是城墙" width="1600" height="900" loading="lazy"></a><figcaption>通往 Mossvale 的路</figcaption></figure>
+    <figure class="wide hours">
+      <div class="hours-view" role="img" aria-label="Reaper 在 Mossvale 城墙下的河边，白天、日落和夜晚">
+        <img src="/assets/shot_castle_river.webp" srcset="/assets/shot_castle_river-s.webp 860w, /assets/shot_castle_river.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1600" height="900" loading="lazy">
+        <img id="hour-sunset" src="/assets/hero_sunset.webp" srcset="/assets/hero_sunset-s.webp 860w, /assets/hero_sunset.webp 1600w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1600" height="900" loading="lazy">
+        <img id="hour-night" src="/assets/shot_night.webp" srcset="/assets/shot_night-s.webp 860w, /assets/shot_night.webp 1280w" sizes="(max-width: 1240px) 100vw, 1112px" alt="" width="1280" height="720" loading="lazy">
+      </div>
+      <label class="hours-control" hidden><span>让夜晚降临 Mossvale</span><input id="hour" type="range" min="0" max="100" value="0" aria-valuetext="白天"></label>
+    </figure>
+  </div>
+  <p class="note">画面来自开发中的游戏。</p>
+  <div class="cards three rise">
+    <article><h3>骑乘与漫游</h3><p>召唤你的恐狼，飞速穿越大地。徒步冲刺，用真实的泳姿游过河流，顺着河水一路到达海洋。</p></article>
+    <article><h3>狩猎与采集</h3><p>开采矿石和石料，砍伐树木，钓鱼，采集草药，猎捕被标记的猎物以获取兽皮。狩猎和剥皮各是一门独立的技能。</p></article>
+    <article><h3>加工与制造</h3><p>每种材料都有自己的加工技能，每个工坊在城里都有自己的帐篷。你穿的和带的，都是你自己做的或赢来的。</p></article>
+  </div>
+</section>
+
+<section id="factions" class="factions">
+  <h2>Oathcrown 还是 Gravesworn</h2>
+  <p class="center">两大阵营彼此对立。选择你为之而战的旗帜。</p>
+  <img src="/assets/factions.webp" srcset="/assets/factions-s.webp 860w, /assets/factions.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" alt="两大阵营 Oathcrown 与 Gravesworn 的徽章" width="1600" height="900" loading="lazy">
+</section>
+
+<section id="promise" class="band dark">
+  <h2>我们的承诺</h2>
+  <ul class="promise rise">
+    <li><strong>绝不付费变强。</strong> 商城只出售外观服装、坐骑外观和角色栏位。</li>
+    <li><strong>装备靠赢得，绝不靠购买。</strong> 最好的装备最多只比普通装备强 13%。</li>
+    <li><strong>没有交易，没有市场，没有卖金者。</strong> 你身上带的，都是你赢来的。</li>
+    <li><strong>服务器说了算。</strong> 伤害、死亡和战利品都由服务器决定，绝不由玩家的电脑决定。</li>
+    <li><strong>倾听玩家。</strong> 投票会被真正采纳，发布后每月都有新内容。</li>
+    <li><strong>没有投资人。</strong> 游戏只对它的玩家负责。</li>
+  </ul>
+</section>
+
+<section id="news" class="news">
+  <div class="wrap">
+    <h2>最新消息</h2>
+    <div class="news-grid rise">
+      <article class="news-card lead-card">
+        <img src="/assets/shot_beach.webp" srcset="/assets/shot_beach-s.webp 860w, /assets/shot_beach.webp 1600w" sizes="(max-width: 980px) 100vw, 560px" alt="Reaper 站在深色沙滩上，海浪拍打着岸边" width="1600" height="900" loading="lazy">
+        <div><time datetime="2026-12-26">2026年12月26日</time><h3>河流汇入海洋</h3><p>环绕 Mossvale 的河水现在穿过大地流向海岸，那里有真实的海浪、可以走上去的沙滩，以及真正会游泳的英雄。</p></div>
+      </article>
+      <article class="news-card"><div><time datetime="2026-12-26">2026年12月26日</time><h3>测试报名已开放</h3><p>留下你的名字来测试 Gravemarked Online。测试开始时我们会写信给你。</p></div></article>
+      <article class="news-card"><div><time datetime="2026-12-24">2026年12月24日</time><h3>Warden 需要一支队伍</h3><p>Thornbound Warden 是一只三星精英。他需要五到八名与他同级的英雄，没有人能独自击倒他。</p></div></article>
+      <article class="news-card"><div><time datetime="2026-12-24">2026年12月24日</time><h3>狩猎、剥皮、加工、制造</h3><p>每种材料都有自己的技能，从矿石和原木到鱼、兽皮和草药，每个工坊在城里都有自己的帐篷。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap" class="band">
+  <h2>路线图</h2>
+  <ol class="road rise">
+    <li class="now"><span class="when">现在</span><h3>游戏的核心</h3><p>战斗、首批职业和 Mossvale。一次一个职业、一个技能，每一个都测试好再做下一个。</p></li>
+    <li><span class="when">2027年6月</span><h3>好友测试</h3><p>五个职业和 Mossvale，通过本网站和我们的启动器与亲近的朋友一起游玩。</p></li>
+    <li><span class="when">最迟2028年12月</span><h3>抢先体验</h3><p>六到七个职业、公会，以及可以争夺的城市。先开放北美和南美。</p></li>
+    <li><span class="when">正式发布</span><h3>整个世界</h3><p>70 级，至少 80 小时的任务和制造，每周的城市战争和世界首领。</p></li>
+    <li><span class="when">之后</span><h3>Steam</h3><p>先是我们自己的网站和启动器，之后登陆 Steam。</p></li>
+  </ol>
+</section>
+
+<section id="about" class="band dark">
+  <h2>关于我们</h2>
+  <p class="center big-text">Gravemarked Online 是一款独立游戏，没有投资人。我们首先是玩家：我们在做自己想玩的 MMORPG，在这里技术和时间决定谁更强，金钱永远不能。</p>
+  <div class="cards three rise">
+    <article><h3>战斗高于一切</h3><p>战斗占游戏的百分之九十。当两项工作冲突时，战斗优先。</p></article>
+    <article><h3>玩家与我们一起决定</h3><p>我们举行投票并真正听取结果。永久封禁每月公开公布。</p></article>
+    <article><h3>公道的价格</h3><p>游戏一次买断，从抢先体验起按月订阅。游戏中赚到的金币可以支付订阅和外观服装。</p></article>
+  </div>
+</section>
+
+<section id="signup" class="signup"><div class="signup-inner">
+  <h2>报名参加测试</h2>
+  <p class="center">留下你的信息，当你所在地区开放测试时我们会写信给你。然后你下载我们的启动器，游玩，并告诉我们你的想法。完全免费，报名也不带任何义务。</p>
+  <form id="signup-form" class="signup-form" action="https://docs.google.com/forms/d/e/1FAIpQLSeAm5_a9fq2RMaFT-_Fzoj-tgtwClLatXDH3dYJoQi8pnxMvQ/formResponse" method="post" target="signup-sink" autocomplete="on">
+    <label>名字或昵称<input type="text" name="entry.1266303864" required maxlength="60" autocomplete="nickname"></label>
+    <label>电子邮箱<input type="email" name="entry.1184108178" required maxlength="120" autocomplete="email" inputmode="email"></label>
+    <label>地区<select name="entry.628157264" required>
+      <option value="">选择你的地区</option><option value="North America">北美洲</option><option value="Central America and Caribbean">中美洲和加勒比地区</option><option value="South America">南美洲</option><option value="Europe">欧洲</option><option value="Asia">亚洲</option><option value="Middle East">中东</option><option value="Africa">非洲</option><option value="Oceania">大洋洲</option></select></label>
+    <label>国家<input type="text" name="entry.1861582585" required maxlength="60" autocomplete="country-name"></label>
+    <label>你想玩的职业<select id="signup-class" name="entry.2037158265">
+      <option value="">还没想好</option><option>Reaper</option><option>Ranger</option><option>Cleric</option><option>Gladiator</option><option>Ninja</option><option>Brawler</option><option>Shaman</option></select></label>
+    <label>你是从哪里知道我们的？<select id="signup-heard" name="entry.719756023" required>
+      <option value="">请选择</option><option>TikTok</option><option>Instagram</option><option>YouTube</option><option>Facebook</option><option>X</option><option>Discord</option><option>Reddit</option><option value="A friend">朋友</option><option value="Other">其他</option></select></label>
+    <label class="trap" aria-hidden="true">网站<input type="text" id="signup-site" tabindex="-1" autocomplete="off"></label>
+    <label class="check"><input type="checkbox" required> 我已年满 17 岁。</label>
+    <label class="check"><input type="checkbox" required> 我同意 Gravemarked Online 保存这些信息，用于就测试事宜与我联系。这些信息绝不会被出售或分享。</label>
+    <button class="btn gold" type="submit">报名参加测试</button>
+    <p id="signup-late" class="late" role="alert" tabindex="-1" hidden>等待时间太长了。请检查你的网络连接，然后再点一次“报名参加测试”。</p>
+    <p class="note">如果想从名单中移除，请用 REMOVE 作为名字再报名一次。</p>
+  </form>
+  <div id="signup-thanks" class="signup-thanks" tabindex="-1" hidden>
+    <h3>你的名字已被铭记</h3>
+    <p>谢谢。你已在测试名单上，测试开始时我们会写信给你。</p>
+  </div>
+  <iframe id="signup-sink" name="signup-sink" class="sink" title="报名" tabindex="-1" aria-hidden="true"></iframe>
+</div></section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><img src="/assets/logo_wide.webp" alt="Gravemarked Online" width="260" height="63" loading="lazy"><p>一款面向 17 岁及以上玩家的黑暗中世纪 MMORPG。计划支持英语、西班牙语、葡萄牙语、简体中文和俄语。</p></div>
+    <nav aria-label="页脚"><a href="#game">战斗</a><a href="#classes">职业</a><a href="#world">世界</a><a href="#factions">阵营</a><a href="#promise">我们的承诺</a><a href="#news">新闻</a><a href="#roadmap">路线图</a><a href="#about">关于我们</a></nav>
+  </div>
+  <p class="copy">&copy; 2026 Gravemarked Online</p>
+  <a class="made" href="https://wilderautomates.com" target="_blank" rel="noopener"><img src="/assets/wa-logo.svg" alt="" width="48" height="38" loading="lazy">Wilder Automates 制作</a>
+</footer>
+
+<dialog id="show" aria-label="原始大小"><button class="close" type="button" aria-label="关闭"><span></span></button><div class="stage"></div></dialog>
+<script src="/lenis.min.js" defer></script>
+<script src="/site.js" defer></script>
+</body>
+</html>
