@@ -267,4 +267,6 @@ html:lang(zh) h1, html:lang(zh) h2 { text-wrap: balance; }
 .social-rail a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #b8964f; border-radius: 50%; background: rgba(14,20,36,.92); }
 .social-rail a:hover, .social-rail a:focus-visible { background: #26314f; }
 .social-rail svg { width: 24px; height: 24px; fill: currentColor; }
-@media (max-width: 900px) { .social-cards { grid-template-columns: repeat(2, 1fr); } .social-rail { display: none; } }
+@media (max-width: 900px) { .social-cards { grid-template-columns: repeat(2, 1fr); } }
+/* Side icons stay on screen on phones too, in their own strip at the right edge */
+@media (max-width: 900px) { .social-rail { right: 4px; gap: 6px; } .social-rail a { width: 40px; height: 40px; } .social-rail svg { width: 22px; height: 22px; } .wrap { padding-right: max(var(--gut), 50px); } }
