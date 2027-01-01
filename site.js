@@ -53,13 +53,15 @@
 
   /* Day, sunset, night: three pictures from the same spot, one slider. */
   var hour = $('#hour'), sunset = $('#hour-sunset'), night = $('#hour-night');
-  hour.parentElement.hidden = false;
-  function turn() {
-    var v = hour.value / 50;
-    sunset.style.opacity = Math.min(1, v); night.style.opacity = Math.max(0, v - 1);
-    hour.setAttribute('aria-valuetext', v < 0.5 ? W.day : v < 1.5 ? W.sunset : W.night);
+  if (hour) {
+    hour.parentElement.hidden = false;
+    function turn() {
+      var v = hour.value / 50;
+      sunset.style.opacity = Math.min(1, v); night.style.opacity = Math.max(0, v - 1);
+      hour.setAttribute('aria-valuetext', v < 0.5 ? W.day : v < 1.5 ? W.sunset : W.night);
+    }
+    hour.addEventListener('input', turn); turn();
   }
-  hour.addEventListener('input', turn); turn();
 
   /* Smooth wheel scrolling with a mouse; phones keep their own touch scrolling. */
   if (window.Lenis && matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
